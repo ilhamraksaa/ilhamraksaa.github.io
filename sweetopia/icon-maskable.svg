@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="maskBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFEBF2" />
+      <stop offset="55%" stop-color="#FFC7DC" />
+      <stop offset="100%" stop-color="#FF9CC0" />
+    </linearGradient>
+    <linearGradient id="berryGradM" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF7DA6" />
+      <stop offset="52%" stop-color="#E83B6F" />
+      <stop offset="100%" stop-color="#B91A4B" />
+    </linearGradient>
+    <linearGradient id="frostGradM" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDF9" />
+      <stop offset="100%" stop-color="#FFE6EE" />
+    </linearGradient>
+  </defs>
+  <!-- Full bleed maskable canvas -->
+  <rect x="0" y="0" width="512" height="512" fill="url(#maskBg)" />
+  <!-- Centered inside 76% safe zone (scaled 0.72 around 256,256) -->
+  <g transform="translate(72, 74) scale(0.72)">
+    <ellipse cx="256" cy="414" rx="116" ry="22" fill="#B91A4B" opacity="0.18" />
+    <path d="M132 232 C132 148, 380 148, 380 232 C380 330, 314 398, 256 404 C198 398, 132 330, 132 232 Z" fill="url(#berryGradM)" stroke="#7A1838" stroke-width="14" stroke-linejoin="round" />
+    <ellipse cx="198" cy="216" rx="34" ry="18" transform="rotate(-24 198 216)" fill="#FFFFFF" opacity="0.48" />
+    <path d="M142 252 Q182 282 218 256 Q256 286 294 256 Q330 282 370 252 C376 226, 366 196, 336 186 C296 172, 216 172, 176 186 C146 196, 136 226, 142 252 Z" fill="url(#frostGradM)" stroke="#7A1838" stroke-width="10" stroke-linejoin="round" />
+    <path d="M256 178 C216 142, 174 148, 166 170 C196 178, 224 184, 256 178 Z" fill="#52BA69" stroke="#226835" stroke-width="9" stroke-linejoin="round" />
+    <path d="M256 178 C296 142, 338 148, 346 170 C316 178, 288 184, 256 178 Z" fill="#52BA69" stroke="#226835" stroke-width="9" stroke-linejoin="round" />
+    <path d="M256 182 C236 130, 276 130, 256 182 Z" fill="#73D487" stroke="#226835" stroke-width="8" stroke-linejoin="round" />
+    <circle cx="212" cy="306" r="14" fill="#3D1C2A" />
+    <circle cx="207" cy="300" r="4.8" fill="#FFFFFF" />
+    <circle cx="300" cy="306" r="14" fill="#3D1C2A" />
+    <circle cx="295" cy="300" r="4.8" fill="#FFFFFF" />
+    <ellipse cx="182" cy="322" rx="16" ry="9" fill="#FF92B8" opacity="0.82" />
+    <ellipse cx="330" cy="322" rx="16" ry="9" fill="#FF92B8" opacity="0.82" />
+    <path d="M238 320 Q256 340 274 320" fill="none" stroke="#3D1C2A" stroke-width="10" stroke-linecap="round" />
+    <polygon points="256,82 269,110 300,114 277,134 283,164 256,149 229,164 235,134 212,114 243,110" fill="#FFE066" stroke="#8C5308" stroke-width="9" stroke-linejoin="round" />
+  </g>
+</svg>
