@@ -1,1 +1,0 @@
-import{Br as e}from"./index-CuGIf-uQ.js";var t=class extends e{async show(e){}async hide(e){}};export{t as SplashScreenWeb};
